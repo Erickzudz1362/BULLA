@@ -1,0 +1,630 @@
+[
+  {
+    "id": "M01",
+    "level": 1,
+    "title": "Cada área tiene su función",
+    "description": "Relaciona los avisos con sus responsables.",
+    "scene": "administracion",
+    "competency": "comunicacion",
+    "xp": 125,
+    "steps": [
+      {
+        "type": "match",
+        "role": "administracion",
+        "prompt": "Envía cada aviso a su área.",
+        "items": [
+          "Faltante de ingredientes",
+          "División de cuenta",
+          "Derrame"
+        ],
+        "targets": [
+          "Cocina",
+          "Caja",
+          "Limpieza y apoyo"
+        ],
+        "correctPairs": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "feedback": "Los mensajes llegan al área que puede actuar."
+      }
+    ],
+    "asset": null
+  },
+  {
+    "id": "M02",
+    "level": 1,
+    "title": "Antes de abrir",
+    "description": "Organiza el inicio del turno.",
+    "scene": "administracion",
+    "competency": "equipo",
+    "xp": 125,
+    "steps": [
+      {
+        "type": "order",
+        "role": "administracion",
+        "prompt": "Construye una reunión breve antes de abrir.",
+        "options": [
+          "Pedir que cada área confirme lo entendido",
+          "Compartir reservas, faltantes y cambios",
+          "Abrir el servicio",
+          "Asignar responsable para cada aviso"
+        ],
+        "correctOrder": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "feedback": "La confirmación evita que un cambio se pierda."
+      }
+    ],
+    "asset": null
+  },
+  {
+    "id": "M03",
+    "level": 1,
+    "title": "Una mesa lista",
+    "description": "Prepara el salón para recibir clientes.",
+    "scene": "limpieza",
+    "competency": "higiene",
+    "xp": 125,
+    "steps": [
+      {
+        "type": "detect",
+        "role": "limpieza",
+        "prompt": "Selecciona los riesgos que deben resolverse antes de habilitar la mesa.",
+        "targets": [
+          {
+            "id": "a",
+            "label": "Derrame",
+            "x": 34,
+            "y": 72,
+            "asset": "objects/derrame.svg"
+          },
+          {
+            "id": "b",
+            "label": "Taza rota",
+            "x": 68,
+            "y": 62,
+            "asset": "objects/taza-rota.svg"
+          },
+          {
+            "id": "c",
+            "label": "Mesa preparada",
+            "x": 16,
+            "y": 40,
+            "asset": "objects/mesa.svg"
+          }
+        ],
+        "correctIds": [
+          "a",
+          "b"
+        ],
+        "feedback": "Señaliza y limpia el área; confirma a servicio que quedó segura."
+      }
+    ],
+    "asset": null
+  },
+  {
+    "id": "M04",
+    "level": 2,
+    "title": "El pedido imposible",
+    "description": "Se agotó el locoto para un pique macho ya pedido.",
+    "scene": "cocina",
+    "competency": "comunicacion",
+    "xp": 150,
+    "steps": [
+      {
+        "type": "choice",
+        "role": "cocina",
+        "prompt": "¿Qué mensaje envías?",
+        "options": [
+          "Preparar otro plato sin avisar",
+          "Avisar a servicio y verificar alternativas",
+          "Esperar un reclamo"
+        ],
+        "correctIndex": 1,
+        "feedback": "El aviso temprano permite responder al cliente."
+      },
+      {
+        "type": "choice",
+        "role": "servicio",
+        "prompt": "Recibiste el aviso. ¿Qué haces?",
+        "options": [
+          "Confirmar recepción y ofrecer una alternativa verificada",
+          "Cambiar sin consultar",
+          "Ignorar el aviso"
+        ],
+        "correctIndex": 0,
+        "feedback": "El cliente debe aceptar el cambio."
+      },
+      {
+        "type": "choice",
+        "role": "caja",
+        "prompt": "El cliente acepta otro plato.",
+        "options": [
+          "Cobrar el pedido original",
+          "Actualizar y confirmar el consumo",
+          "Cerrar sin revisar"
+        ],
+        "correctIndex": 1,
+        "feedback": "Caja registra el consumo correcto."
+      }
+    ],
+    "asset": null
+  },
+  {
+    "id": "M05",
+    "level": 2,
+    "title": "Pedidos al mismo tiempo",
+    "description": "Tres mesas esperan y los platos ya están listos.",
+    "scene": "salon",
+    "competency": "atencion",
+    "xp": 150,
+    "steps": [
+      {
+        "type": "match",
+        "role": "servicio",
+        "prompt": "Revisa cada pedido y entrégalo a la mesa correcta.",
+        "items": [
+          "Api con buñuelo · mesa 2",
+          "Silpancho · mesa 4",
+          "Salteña · mesa 1"
+        ],
+        "targets": [
+          "Mesa 1",
+          "Mesa 2",
+          "Mesa 4"
+        ],
+        "correctPairs": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "feedback": "Verificar el número de mesa reduce errores."
+      }
+    ],
+    "asset": null
+  },
+  {
+    "id": "M06",
+    "level": 2,
+    "title": "La cuenta compartida",
+    "description": "Dos clientes quieren pagar por separado.",
+    "scene": "caja",
+    "competency": "atencion",
+    "xp": 150,
+    "steps": [
+      {
+        "type": "order",
+        "role": "caja",
+        "prompt": "Ordena el cierre de cuenta.",
+        "options": [
+          "Confirmar montos y consumos con servicio",
+          "Registrar pagos y entregar comprobantes",
+          "Consultar cómo dividir la cuenta"
+        ],
+        "correctOrder": [
+          2,
+          0,
+          1
+        ],
+        "feedback": "La coordinación evita cobros incorrectos."
+      }
+    ],
+    "asset": null
+  },
+  {
+    "id": "M07",
+    "level": 3,
+    "title": "Un pedido con alergia",
+    "description": "Un cliente informa una alergia a un ingrediente.",
+    "scene": "cocina",
+    "competency": "higiene",
+    "xp": 175,
+    "steps": [
+      {
+        "type": "choice",
+        "role": "servicio",
+        "prompt": "¿Qué debes hacer?",
+        "options": [
+          "Anotar y comunicar la alergia a cocina",
+          "Prometer que el plato es seguro sin consultar",
+          "Omitirla si hay prisa"
+        ],
+        "correctIndex": 0,
+        "feedback": "La alerta debe llegar completa a cocina."
+      },
+      {
+        "type": "choice",
+        "role": "cocina",
+        "prompt": "No puedes garantizar la ausencia de contaminación cruzada.",
+        "options": [
+          "Servir de todas maneras",
+          "Confirmar que no puedes garantizar seguridad y comunicar alternativas verificadas",
+          "Retirar el ingrediente del plato listo"
+        ],
+        "correctIndex": 1,
+        "feedback": "No se debe servir un plato cuya seguridad no se puede verificar."
+      }
+    ],
+    "asset": null
+  },
+  {
+    "id": "M08",
+    "level": 3,
+    "title": "El cambio de menú",
+    "description": "Administración aprueba un cambio de disponibilidad.",
+    "scene": "administracion",
+    "competency": "comunicacion",
+    "xp": 175,
+    "steps": [
+      {
+        "type": "match",
+        "role": "administracion",
+        "prompt": "Relaciona la información con su destinatario.",
+        "items": [
+          "Actualizar platos ofrecidos",
+          "Actualizar cobro",
+          "Verificar insumos"
+        ],
+        "targets": [
+          "Caja",
+          "Servicio",
+          "Cocina"
+        ],
+        "correctPairs": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "feedback": "Todas las áreas trabajan con la misma información."
+      }
+    ],
+    "asset": null
+  },
+  {
+    "id": "M09",
+    "level": 3,
+    "title": "Demora inesperada",
+    "description": "Una comanda tardará más de lo previsto.",
+    "scene": "salon",
+    "competency": "atencion",
+    "xp": 175,
+    "steps": [
+      {
+        "type": "order",
+        "role": "servicio",
+        "prompt": "Ordena cómo atender la demora.",
+        "options": [
+          "Informar al cliente con un tiempo confirmado",
+          "Consultar el tiempo estimado a cocina",
+          "Dar seguimiento al pedido"
+        ],
+        "correctOrder": [
+          1,
+          0,
+          2
+        ],
+        "feedback": "Informar de forma clara reduce incertidumbre."
+      }
+    ],
+    "asset": null
+  },
+  {
+    "id": "M10",
+    "level": 4,
+    "title": "Alerta en el pasillo",
+    "description": "Un derrame bloquea el paso entre salón y cocina.",
+    "scene": "limpieza",
+    "competency": "higiene",
+    "xp": 200,
+    "steps": [
+      {
+        "type": "order",
+        "role": "limpieza",
+        "prompt": "Construye la respuesta para mantener el pasillo seguro.",
+        "options": [
+          "Colocar señalización y cerrar el paso",
+          "Guiar a clientes por una ruta alternativa",
+          "Limpiar el derrame con el protocolo correspondiente",
+          "Confirmar que el piso está seco y reabrir el paso"
+        ],
+        "correctOrder": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "feedback": "El paso se cierra, se desvía el tránsito y solo se reabre cuando vuelve a ser seguro."
+      },
+      {
+        "type": "choice",
+        "role": "servicio",
+        "prompt": "¿Cómo coordinas el tránsito?",
+        "options": [
+          "Guiar a clientes por una ruta segura",
+          "Pedir que pasen rápido",
+          "Ignorar el aviso"
+        ],
+        "correctIndex": 0,
+        "feedback": "La seguridad tiene prioridad."
+      }
+    ],
+    "asset": null
+  },
+  {
+    "id": "M11",
+    "level": 4,
+    "title": "La freidora se recalienta",
+    "description": "La freidora emite olor a quemado mientras salen pedidos.",
+    "scene": "cocina",
+    "competency": "resolucion",
+    "xp": 200,
+    "steps": [
+      {
+        "type": "choice",
+        "role": "cocina",
+        "prompt": "¿Qué haces al notar el recalentamiento?",
+        "options": [
+          "Subir la temperatura para terminar más rápido",
+          "Apagarla, aislar el área y reportar la falla",
+          "Seguir usándola sin avisar"
+        ],
+        "correctIndex": 1,
+        "feedback": "Cocina detuvo el riesgo y avisó antes de reorganizar los pedidos."
+      },
+      {
+        "type": "choice",
+        "role": "administracion",
+        "prompt": "Recibes el reporte de la freidora.",
+        "options": [
+          "Confirmar recepción, asignar seguimiento y avisar a las áreas afectadas",
+          "Esperar al cierre sin responder",
+          "Culpar al trabajador"
+        ],
+        "correctIndex": 0,
+        "feedback": "La falla queda asignada y las áreas afectadas conocen el cambio."
+      }
+    ],
+    "asset": null
+  },
+  {
+    "id": "M12",
+    "level": 4,
+    "title": "Promoción confundida",
+    "description": "Caja y servicio tienen información diferente sobre una oferta.",
+    "scene": "caja",
+    "competency": "resolucion",
+    "xp": 200,
+    "steps": [
+      {
+        "type": "choice",
+        "role": "caja",
+        "prompt": "¿Qué haces?",
+        "options": [
+          "Cobrar sin verificar",
+          "Consultar la promoción vigente con administración",
+          "Inventar un descuento"
+        ],
+        "correctIndex": 1,
+        "feedback": "Los cobros deben corresponder a información confirmada."
+      },
+      {
+        "type": "choice",
+        "role": "administracion",
+        "prompt": "¿Cómo cierras la incidencia?",
+        "options": [
+          "Compartir condiciones verificadas con caja y servicio",
+          "Enviar instrucciones solo a cocina",
+          "Ignorar el problema"
+        ],
+        "correctIndex": 0,
+        "feedback": "Las áreas deben tener la misma versión."
+      }
+    ],
+    "asset": null
+  },
+  {
+    "id": "M13",
+    "level": 5,
+    "title": "Reserva de último momento",
+    "description": "Llega una reserva grande antes del almuerzo.",
+    "scene": "administracion",
+    "competency": "equipo",
+    "xp": 225,
+    "steps": [
+      {
+        "type": "order",
+        "role": "administracion",
+        "prompt": "Organiza las acciones de coordinación.",
+        "options": [
+          "Confirmar disponibilidad de mesas y cocina",
+          "Asignar zonas e informar condiciones al equipo",
+          "Confirmar reserva al cliente"
+        ],
+        "correctOrder": [
+          0,
+          1,
+          2
+        ],
+        "feedback": "Confirmar capacidad antes de comprometer el servicio."
+      }
+    ],
+    "asset": null
+  },
+  {
+    "id": "M14",
+    "level": 5,
+    "title": "Un reclamo bien resuelto",
+    "description": "El cliente recibe un pedido distinto al solicitado.",
+    "scene": "salon",
+    "competency": "atencion",
+    "xp": 225,
+    "steps": [
+      {
+        "type": "choice",
+        "role": "servicio",
+        "prompt": "¿Cómo respondes?",
+        "options": [
+          "Ofrecer un descuento antes de entender qué ocurrió",
+          "Escuchar, confirmar el pedido y coordinar la solución",
+          "Culpar a cocina delante del cliente"
+        ],
+        "correctIndex": 1,
+        "feedback": "Escucha y verificación antes de actuar."
+      },
+      {
+        "type": "order",
+        "role": "cocina",
+        "prompt": "Ordena cómo cocina corrige el pedido.",
+        "options": [
+          "Confirmar el plato correcto y sus condiciones",
+          "Informar el tiempo real de preparación",
+          "Preparar el plato corregido",
+          "Avisar a servicio cuando esté listo"
+        ],
+        "correctOrder": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "feedback": "La corrección requiere confirmación."
+      },
+      {
+        "type": "match",
+        "role": "caja",
+        "prompt": "Relaciona cada consumo con el ajuste correcto.",
+        "items": [
+          "Plato equivocado que fue retirado",
+          "Plato correcto que sí se consumió",
+          "Compensación autorizada por administración"
+        ],
+        "targets": [
+          "No cobrar",
+          "Mantener en la cuenta",
+          "Aplicar el ajuste autorizado"
+        ],
+        "correctPairs": [
+          [0, 0],
+          [1, 1],
+          [2, 2]
+        ],
+        "feedback": "El cierre debe coincidir con el consumo autorizado."
+      }
+    ],
+    "asset": null
+  },
+  {
+    "id": "M15",
+    "level": 5,
+    "title": "El turno de oro",
+    "description": "El equipo resuelve una cadena completa de incidencias.",
+    "scene": "salon",
+    "competency": "equipo",
+    "xp": 225,
+    "steps": [
+      {
+        "type": "match",
+        "role": "cocina",
+        "prompt": "Envía cada incidencia al área que debe actuar ahora.",
+        "items": [
+          "Se agotó un ingrediente de un pedido activo",
+          "Hay un derrame en la ruta del salón",
+          "Cambió el consumo de una mesa"
+        ],
+        "targets": [
+          "Servicio",
+          "Limpieza",
+          "Caja"
+        ],
+        "correctPairs": [
+          [0, 0],
+          [1, 1],
+          [2, 2]
+        ],
+        "feedback": "Cada incidencia llegó al área que puede actuar."
+      },
+      {
+        "type": "order",
+        "role": "servicio",
+        "prompt": "Ordena cómo confirmas la alternativa con el cliente.",
+        "options": [
+          "Explicar el faltante y presentar la alternativa",
+          "Confirmar que el cliente acepta el cambio",
+          "Avisar a cocina para preparar la alternativa",
+          "Actualizar la comanda para caja"
+        ],
+        "correctOrder": [0, 1, 2, 3],
+        "feedback": "El cliente aceptó el cambio y las áreas recibieron la misma comanda."
+      },
+      {
+        "type": "choice",
+        "role": "limpieza",
+        "prompt": "El derrame está junto a una ruta activa. ¿Qué haces?",
+        "options": [
+          "Limpiar sin avisar mientras las personas siguen pasando",
+          "Señalizar, desviar el paso, limpiar y confirmar zona segura",
+          "Esperar a que termine el turno"
+        ],
+        "correctIndex": 1,
+        "feedback": "La higiene no se negocia."
+      },
+      {
+        "type": "choice",
+        "role": "caja",
+        "prompt": "La mesa terminó el plato principal y pidió postre. ¿Cómo preparas la cuenta?",
+        "options": [
+          "Cobrar únicamente el plato principal",
+          "Confirmar plato y postre con servicio antes de cobrar",
+          "Agregar consumos que la mesa no pidió"
+        ],
+        "correctIndex": 1,
+        "feedback": "La cuenta contiene exactamente lo que la mesa consumió."
+      },
+      {
+        "type": "order",
+        "role": "administracion",
+        "prompt": "Ordena el cierre del turno.",
+        "options": [
+          "Recoger las confirmaciones de cada área",
+          "Registrar los acuerdos y pendientes",
+          "Asignar responsables para el siguiente turno"
+        ],
+        "correctOrder": [0, 1, 2],
+        "feedback": "El aprendizaje colectivo continúa después del turno."
+      }
+    ],
+    "asset": null
+  }
+]

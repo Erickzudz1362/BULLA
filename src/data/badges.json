@@ -1,0 +1,32 @@
+[
+  {
+    "id": "comunicacion",
+    "title": "Comunicación eficaz",
+    "asset": "badges/comunicacion.svg",
+    "unlockRule": "Completar todas las misiones de esta competencia al menos una vez"
+  },
+  {
+    "id": "equipo",
+    "title": "Trabajo en equipo",
+    "asset": "badges/equipo.svg",
+    "unlockRule": "Completar todas las misiones de esta competencia al menos una vez"
+  },
+  {
+    "id": "higiene",
+    "title": "Higiene y seguridad",
+    "asset": "badges/higiene.svg",
+    "unlockRule": "Completar todas las misiones de esta competencia al menos una vez"
+  },
+  {
+    "id": "atencion",
+    "title": "Atención de calidad",
+    "asset": "badges/atencion.svg",
+    "unlockRule": "Completar todas las misiones de esta competencia al menos una vez"
+  },
+  {
+    "id": "resolucion",
+    "title": "Resolución de problemas",
+    "asset": "badges/resolucion.svg",
+    "unlockRule": "Completar todas las misiones de esta competencia al menos una vez"
+  }
+]

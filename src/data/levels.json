@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "title": "Conoce tu BULLA",
+    "missionIds": [
+      "M01",
+      "M02",
+      "M03"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Hora pico cochabambina",
+    "missionIds": [
+      "M04",
+      "M05",
+      "M06"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "La comanda misteriosa",
+    "missionIds": [
+      "M07",
+      "M08",
+      "M09"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "¡BULLA en emergencia!",
+    "missionIds": [
+      "M10",
+      "M11",
+      "M12"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "El equipo de oro",
+    "missionIds": [
+      "M13",
+      "M14",
+      "M15"
+    ]
+  }
+]

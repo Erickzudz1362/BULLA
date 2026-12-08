@@ -1,0 +1,37 @@
+[
+  {
+    "id": "cocina",
+    "label": "Cocina",
+    "positions": 5,
+    "avatar": "avatars/cocina.webp",
+    "scene": "cocina"
+  },
+  {
+    "id": "servicio",
+    "label": "Servicio",
+    "positions": 5,
+    "avatar": "avatars/servicio.webp",
+    "scene": "salon"
+  },
+  {
+    "id": "caja",
+    "label": "Caja",
+    "positions": 1,
+    "avatar": "avatars/caja.webp",
+    "scene": "caja"
+  },
+  {
+    "id": "limpieza",
+    "label": "Limpieza y apoyo",
+    "positions": 2,
+    "avatar": "avatars/limpieza.webp",
+    "scene": "limpieza"
+  },
+  {
+    "id": "administracion",
+    "label": "Administración",
+    "positions": 1,
+    "avatar": "avatars/administracion.webp",
+    "scene": "administracion"
+  }
+]

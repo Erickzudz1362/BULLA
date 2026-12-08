@@ -1,0 +1,72 @@
+{
+  "backgrounds": [
+    "backgrounds/administracion.webp",
+    "backgrounds/caja.webp",
+    "backgrounds/cocina.webp",
+    "backgrounds/fachada.svg",
+    "backgrounds/limpieza.webp",
+    "backgrounds/salon.webp"
+  ],
+  "avatars": [
+    "avatars/administracion.webp",
+    "avatars/caja.webp",
+    "avatars/cocina.webp",
+    "avatars/limpieza.webp",
+    "avatars/servicio.webp"
+  ],
+  "clients": [
+    "clients/cliente-1.svg",
+    "clients/cliente-2.svg",
+    "clients/cliente-3.svg"
+  ],
+  "food": [
+    "food/almuerzo-ejecutivo.svg",
+    "food/cafe.svg",
+    "food/croissant.svg",
+    "food/ensalada-cesar.svg",
+    "food/huevos-benedictinos.svg",
+    "food/spaghetti.webp"
+  ],
+  "objects": [
+    "objects/bandeja.svg",
+    "objects/basura.svg",
+    "objects/caja-registradora.svg",
+    "objects/comanda.svg",
+    "objects/derrame.svg",
+    "objects/ingredientes.svg",
+    "objects/mesa.svg",
+    "objects/recibo.svg",
+    "objects/senal-piso-mojado.svg",
+    "objects/taza-rota.svg",
+    "objects/trapeador.svg",
+    "objects/utensilios.svg"
+  ],
+  "badges": [
+    "badges/atencion.svg",
+    "badges/comunicacion.svg",
+    "badges/equipo.svg",
+    "badges/higiene.svg",
+    "badges/resolucion.svg"
+  ],
+  "sounds": [
+    "sounds/alerta.wav",
+    "sounds/click.wav",
+    "sounds/correcto.wav",
+    "sounds/error.wav",
+    "sounds/mensaje.wav",
+    "sounds/nivel.wav"
+  ],
+  "references": [
+    "references/flujo.webp",
+    "references/guia-visual.webp",
+    "references/pantallas.webp",
+    "references/partida.webp"
+  ],
+  "generated": [
+    "generated/salon-hd.png",
+    "generated/cocina-caja-hd.png",
+    "generated/limpieza-admin-hd.png",
+    "generated/equipo-hd.png",
+    "generated/platos-bolivianos-hd.png"
+  ]
+}
